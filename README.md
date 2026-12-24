@@ -4,7 +4,7 @@ A full-stack online perfume shop for the Moroccan market, built as a portfolio p
 
 The site is in French, prices are in Moroccan dirhams (DH), and it's designed for phones first.
 
-**Live demo:** coming soon
+**Live demo:** [demo](https://perfume-shop-beta-blond.vercel.app/)
 
 ![The home page](docs/screenshots/home.webp)
 
